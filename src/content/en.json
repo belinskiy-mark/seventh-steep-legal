@@ -63,12 +63,12 @@
     "langs_note": "In English, Ukrainian, Simplified and Traditional Chinese."
   },
   "guides_index": {
-    "title": "Gongfu brewing guides for puerh: Seventh Steep",
-    "description": "Short gongfu brewing guides for puerh: grams for 100 and 150 ml, water temperature in °C and °F, rinse and infusion times.",
+    "title": "Gongfu brewing guides for puerh and white tea: Seventh Steep",
+    "description": "Short gongfu brewing guides for puerh and Yunnan white tea: grams for 100 and 150 ml, water temperature in °C and °F, rinse and infusion times.",
     "eyebrow": "Brewing guides",
     "h1": "Gongfu brewing guides",
     "lead": "Short, practical guides with grams, water temperature and infusion times. The numbers are the same ones the app uses.",
-    "in_progress": "Guides for aged sheng and Yunnan white tea are in progress.",
+    "in_progress": "",
     "box_h2": "Brew with a timer",
     "box_p": "Seventh Steep times the rinse and every infusion for you, and shows the next one before you pour."
   },
@@ -156,6 +156,83 @@
         "Leave the lid open between infusions. Hot, wet leaf under a closed lid keeps cooking and turns bitter.",
         "Bitter cup? Lower the water by 2 to 3 °C or make the next infusion a few seconds shorter.",
         "Loosen a piece from the cake gently with a tea pick. Whole leaves give a cleaner cup than broken ones.",
+        "Keep going while the tea still has taste. After the list, add {step} seconds for each new infusion."
+      ]
+    },
+    "aged-sheng-puerh": {
+      "short": "Aged sheng puerh",
+      "title": "How to brew aged sheng puerh gongfu style",
+      "meta_title": "Aged sheng puerh gongfu: temperature, grams and steeping times",
+      "description": "Aged sheng (raw) puerh, gongfu style: {g100} g per 100 ml, {temp_c} °C ({temp_f} °F), a {rinse} s rinse and a full list of steeping times.",
+      "card": "Raw puerh with five or more years of age. {temp_c} °C water, a {rinse} second rinse, short first infusions.",
+      "intro": [
+        "Aged sheng is raw puerh that has rested for years. In this guide that means five years or more. Time makes it darker, softer and deeper than young sheng.",
+        "It needs hotter water than young sheng to open up. How it was stored matters a lot, so use the numbers below as a starting point and change them to your taste."
+      ],
+      "steps": [
+        "Heat the water to {temp_c} °C ({temp_f} °F). The range for this tea is {range_c} °C ({range_f} °F).",
+        "Pour hot water into the empty vessel and the cups to warm them. Pour it out.",
+        "Put in {g100} g of leaf for a 100 ml vessel, or {g150} g for 150 ml.",
+        "Rinse: fill the vessel, wait {rinse} seconds, pour the water out. Do not drink the rinse.",
+        "First infusion: fill the vessel, wait {first} seconds, then pour all of the tea into a pitcher or the cups.",
+        "Go on with the next infusion times from the list. Pour out all of the tea each time."
+      ],
+      "tips": [
+        "An old, tight cake opens slowly. If the first cup is thin, wait a minute after the rinse and let the steam loosen the leaf.",
+        "Keep the water close to boiling the whole session. Water that has cooled makes this tea taste flat.",
+        "Too strong or drying? Make the next infusion a few seconds shorter before you lower the temperature.",
+        "Loosen a piece from the cake gently with a tea pick. Whole leaves give a cleaner cup than broken ones.",
+        "Keep going while the tea still has taste. After the list, add {step} seconds for each new infusion."
+      ]
+    },
+    "yunnan-white-tea": {
+      "short": "Yunnan white tea",
+      "title": "How to brew Yunnan white tea gongfu style",
+      "meta_title": "Yunnan white tea (moonlight white) gongfu: temperature, grams, times",
+      "description": "Young Yunnan white tea, gongfu style: {g100} g per 100 ml, {temp_c} °C ({temp_f} °F), no rinse and a full list of infusion times.",
+      "card": "Moonlight white, young. {temp_c} °C water, no rinse, longer first infusions than puerh.",
+      "intro": [
+        "Yunnan white tea, often sold as moonlight white (Yue Guang Bai), is lightly processed: the leaf is withered and dried. The taste is soft and sweet.",
+        "It is more delicate than puerh. Use cooler water, skip the rinse and give the first infusions more time. The numbers below are a starting point: change them to your taste."
+      ],
+      "steps": [
+        "Heat the water to {temp_c} °C ({temp_f} °F). The range for this tea is {range_c} °C ({range_f} °F).",
+        "Pour hot water into the empty vessel and the cups to warm them. Pour it out.",
+        "Put in {g100} g of leaf for a 100 ml vessel, or {g150} g for 150 ml. The leaf is light and takes a lot of room, so weigh it.",
+        "Do not rinse. Fill the vessel, wait {first} seconds, then pour all of the tea into a pitcher or the cups. This first cup is for drinking.",
+        "Go on with the next infusion times from the list. Pour out all of the tea each time."
+      ],
+      "tips": [
+        "Do not judge the amount by eye. {g100} g of loose white tea can fill a small gaiwan almost to the lid.",
+        "The second infusion is a little shorter than the first, because the leaf is already wet and open.",
+        "Thin cup? Make the next infusion longer before you raise the temperature.",
+        "Pour the water along the wall of the vessel, not straight onto the leaf.",
+        "Keep going while the tea still has taste. After the list, add {step} seconds for each new infusion."
+      ]
+    },
+    "aged-white-tea": {
+      "short": "Aged white tea",
+      "title": "How to brew aged white tea gongfu style",
+      "meta_title": "Aged white tea gongfu: temperature, grams and steeping times",
+      "description": "Aged white tea, gongfu style: {g100} g per 100 ml, {temp_c} °C ({temp_f} °F), a {rinse} s rinse and a full list of infusion times.",
+      "card": "White tea with three or more years of age. {temp_c} °C water, a quick {rinse} second rinse.",
+      "intro": [
+        "Aged white tea is white tea that has rested for three years or more. It gets darker, rounder and sweeter with time.",
+        "Unlike young white tea, it takes very hot water. It is often pressed into cakes. Use the numbers below as a starting point and change them to your taste."
+      ],
+      "steps": [
+        "Heat the water to {temp_c} °C ({temp_f} °F). The range for this tea is {range_c} °C ({range_f} °F).",
+        "Pour hot water into the empty vessel and the cups to warm them. Pour it out.",
+        "Put in {g100} g of leaf for a 100 ml vessel, or {g150} g for 150 ml.",
+        "Rinse quickly: fill the vessel, wait {rinse} seconds, pour the water out.",
+        "First infusion: fill the vessel, wait {first} seconds, then pour all of the tea into a pitcher or the cups.",
+        "Go on with the next infusion times from the list. Pour out all of the tea each time."
+      ],
+      "tips": [
+        "Pressed tea opens slowly. If the first cup is thin, make the second one a few seconds longer.",
+        "Loosen the leaf from the cake in thin layers with a tea pick. White tea leaves are brittle and break easily.",
+        "Check the age before you choose the temperature. If the tea is still young, brew it cooler, like a young Yunnan white.",
+        "Too strong? Make the next infusion a few seconds shorter. Too thin? Make it a few seconds longer.",
         "Keep going while the tea still has taste. After the list, add {step} seconds for each new infusion."
       ]
     }

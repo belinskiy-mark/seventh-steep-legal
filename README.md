@@ -42,6 +42,6 @@ Same for `Onest-Regular` and `Onest-SemiBold`; `NotoSerifSC-Brand` with `--unico
 
 - `PROVIDER_TOKEN` at the top of `tools/build.py` comes from the App Store Connect campaign link generator. Campaign data shows in App Store Connect only after 5 or more downloads per campaign.
 - Links inside pages are relative, so the site works both at `belinskiy-mark.github.io/seventh-steep-legal/` and at `seventhsteep.com/`. Canonical, Open Graph and sitemap URLs use `https://seventhsteep.com`.
-- App Store campaigns: `site-home`, `site-guides`, `guide-shou`, `guide-sheng-young`, with a language suffix on the other languages (`-uk`, `-zh-hans`, `-zh-hant`), for example `guide-shou-uk`.
+- App Store campaigns: `site-home`, `site-guides`, `guide-shou`, `guide-sheng-young`, `guide-sheng-aged`, `guide-white-young`, `guide-white-aged`, with a language suffix on the other languages (`-uk`, `-zh-hans`, `-zh-hant`), for example `guide-shou-uk`.
 - Languages: English at the root, the others under `uk/`, `zh-hans/`, `zh-hant/` (same slugs). Every page has a language switch, hreflang alternates (plus `x-default` to English) and its own Open Graph image. Ukrainian uses a decimal comma; °F is shown in English only, as in the app.
 - Chinese text: reviewed with DeepSeek on 2026-11-12 (the project's accepted check), not by a native speaker. Chinese pages use the system CJK fonts; no CJK font is hosted.
